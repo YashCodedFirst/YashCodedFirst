@@ -1,5 +1,5 @@
 # 💫 About Me:
-# 👨‍💻 Yash<br><br>🤖 AI & Machine Learning Explorer  <br>🔥 Hackathon Freak | Competitive Coder  <br>🚀 Turning ideas into intelligent applications  <br>🎓 Class 12 • G.B.S.S.S, Vasundhara Enclave, Delhi-96  <br>📧 yashcodedfirst@gmail.com<br><br>### ⚡ Fun Facts<br>- 🧠 AI is my playground<br>- 💻 Coffee + Code = Happiness ☕<br>- 🏆 Always up for a coding challenge<br>- 🌍 Dreaming of building products that impact millions<br><br>> "The future belongs to those who build it."
+# 👨‍💻 Yash<br><br>🤖 AI & Machine Learning <br>🔥 Hackathon Freak | Competitive Coder  <br>🚀 Turning ideas into intelligent applications  <br>🎓 Class 12 • G.B.S.S.S, Vasundhara Enclave, Delhi-96  <br>📧 yashcodedfirst@gmail.com<br><br>### ⚡ Fun Facts<br>- 🧠 AI is my playground<br>- 💻 Coffee + Code = Happiness ☕<br>- 🏆 Always up for a coding challenge<br>- 🌍 Dreaming of building products that impact millions<br><br>> "The future belongs to those who build it."
 
 
 ## 🌐 Socials:
